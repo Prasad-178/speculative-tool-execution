@@ -1,0 +1,5 @@
+/speculative-tool-execution
+/speculative-tool-execution.exe
+*.test
+coverage.out
+.DS_Store
